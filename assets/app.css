@@ -564,7 +564,7 @@ fieldset[hidden],
   padding-top: 40px;
 }
 .section-soft {
-  background: #fff;
+  background: rgba(255, 255, 255, 0.6);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
 }
@@ -612,15 +612,17 @@ fieldset[hidden],
   overflow: hidden;
   isolation: isolate;
 }
-.hero::before,
-.hero::after {
-  content: "";
-  position: absolute;
+/* Blurred clinic photo behind the whole home page; scale hides the soft blur edges. */
+.page-bg {
+  position: fixed;
   inset: 0;
   z-index: -1;
-}
-.hero::before {
-  background: #edf2ff;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.3;
+  filter: blur(12px);
+  transform: scale(1.1);
 }
 .hero-inner {
   display: grid;

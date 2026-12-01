@@ -106,6 +106,8 @@ $products = [
 ];
 ?>
 
+<img class="page-bg" <?= img("g-5", "420px") ?> alt="" decoding="async" />
+
 <section class="hero" id="home">
     <div class="hero-inner">
         <div class="hero-copy">
